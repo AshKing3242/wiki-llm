@@ -1,0 +1,53 @@
+---
+title: Operating Leverage
+type: concept
+sources:
+- raw/annual-reports/hal-fy24-summary.md
+- raw/transcripts/bdl-q4fy24-concall.md
+- raw/sector-notes/defence-sector-overview-2024.md
+- raw/sector-notes/dpsu-comparison-note.md
+- raw/investor-notes/hal-investment-thesis.md
+related: []
+created: '2026-04-08'
+updated: '2026-04-08'
+confidence: 0.5
+summary: 'Concept: Operating Leverage'
+definition: ''
+related_concepts: []
+---
+
+# Operating Leverage
+
+## Definition
+
+_Needs definition._
+
+## How It Works
+
+_Extract from source context:_
+
+> Defence.
+
+## Financial Highlights FY24
+
+HAL reported revenue of Rs 28,162 crore in FY24, up 8.3% YoY. EBITDA margin stood at 26.4%, reflecting strong operating leverage on higher Tejas deliveries. PAT margin was 18.1%, with net profit of Rs 5,101 crore. ROCE improved to 32.7%, among the highest in t
+
+## Why It Matters
+
+_Significance for defense-sector equity research._
+
+## Variants and Related Ideas
+
+- _To be filled._
+
+## Known Limitations
+
+- _To be filled._
+
+## Sources
+
+- `raw/annual-reports/hal-fy24-summary.md`
+
+## Open Questions
+
+- _Review this concept page for accuracy._
