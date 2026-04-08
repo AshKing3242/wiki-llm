@@ -1,12 +1,14 @@
 ---
-title: "Index"
+title: Index
 type: index
 sources: []
-related: ["wiki/overview.md", "wiki/log.md"]
-created: "2026-04-08"
-updated: "2026-04-08"
+related:
+- wiki/overview.md
+- wiki/log.md
+created: '2026-04-08'
+updated: '2026-04-08'
 confidence: high
-summary: "Master index of all wiki pages."
+summary: Master index of all wiki pages.
 ---
 
 # Wiki Index
@@ -35,4 +37,4 @@ _No comparison pages yet._
 
 ## Open Gaps
 
-- No source material has been ingested. Add files to `raw/` and run `ingest <path>` to begin.
+- No source material has been ingested. Add files to `raw/` and run `python ingest.py raw/<path>` to begin.
